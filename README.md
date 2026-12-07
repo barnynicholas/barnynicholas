@@ -1,3 +1,6 @@
+<div style="font-family: 'JetBrains Mono', monospace;">
+
+barny
 
 hey, i'm barny 👋
 
@@ -16,3 +19,5 @@ outside of code
 gaming, reading, music, and occasionally touching grass 🌿
 
 <sub>still figuring things out. one commit at a time. ⌘</sub>
+
+</div>
