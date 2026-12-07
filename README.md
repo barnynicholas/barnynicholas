@@ -1,4 +1,3 @@
-barny
 
 hey, i'm barny 👋
 
