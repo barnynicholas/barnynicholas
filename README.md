@@ -1,21 +1,19 @@
-<div style="font-family: 'JetBrains Mono', monospace;">
-
 barny
 
-i build things with code — mostly web stuff and small games. currently learning javascript, typescript, and game maker language.
+hey, i'm barny 👋
 
-i want to work in cybersecurity someday. right now i'm just figuring things out, one project at a time.
+just a guy who likes building things with code.
 
-projects
+i've worked with python, java, javascript, html, and css. currently exploring web development, small projects, and cybersecurity.
 
-i made barny-dev, a black and white portfolio site that pulls live data from github. also blockdynasty, a game project built in game maker language.
+currently
 
-hobbies
+- learning new things ✨
+- building and experimenting 🛠️
+- working towards a future in cybersecurity 🔒
 
-gaming, reading, and music. nothing too exciting.
+outside of code
 
-connect
+gaming, reading, music, and occasionally touching grass 🌿
 
-github.com/barnynicholas
-
-</div>
+<sub>still figuring things out. one commit at a time. ⌘</sub>
