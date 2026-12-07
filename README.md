@@ -14,6 +14,14 @@ currently
 
 &nbsp;&nbsp;\- working towards a future in cybersecurity 🔒
 
-outside of code
+here are some of the things i like to do while i am not coding or working with ai
 
-gaming, reading, music, and occasionally touching grass 🌿
+&nbsp;&nbsp;\- i play games
+
+&nbsp;&nbsp;\- i read books
+
+&nbsp;&nbsp;\- i listen to music
+
+&nbsp;&nbsp;\- i occasionally go on walks
+
+&nbsp;&nbsp;\- i play football, badminton and volleyball
