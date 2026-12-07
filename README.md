@@ -8,11 +8,11 @@ i've worked with python, java, javascript, html, and css.
 
 currently
 
-\- learning new things ✨
+&nbsp;&nbsp;\- learning new things ✨
 
-\- building and experimenting 🛠️
+&nbsp;&nbsp;\- building and experimenting 🛠️
 
-\- working towards a future in cybersecurity 🔒
+&nbsp;&nbsp;\- working towards a future in cybersecurity 🔒
 
 outside of code
 
