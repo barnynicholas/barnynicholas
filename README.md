@@ -1,7 +1,5 @@
 <div style="font-family: 'JetBrains Mono', monospace;">
 
-barny
-
 hey, i'm barny 👋
 
 just a guy who likes building things with code.
