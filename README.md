@@ -1,5 +1,3 @@
-<div style="font-family: 'JetBrains Mono', monospace;">
-
 hey, i'm barny 👋
 
 just a guy who likes building things with code.
@@ -17,9 +15,3 @@ currently
 outside of code
 
 gaming, reading, music, and occasionally touching grass 🌿
-
-![github stats](https://github-readme-stats.vercel.app/api?username=barnynicholas&show_icons=true&theme=dark&hide_border=true)
-
-<sub>still figuring things out. one commit at a time. ⌘</sub>
-
-</div>
